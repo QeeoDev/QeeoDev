@@ -72,7 +72,7 @@
 
 <div align="center">
 
-→ **[rice.hetose.qzz.io](https://rice.hetose.qzz.io)** · 微信 / 支付宝 · 金额随意 · 是否公开由你决定
+→ **[novairs.xyz](https://novairs.xyz)** · 微信 / 支付宝 · 金额随意 · 是否公开由你决定
 
 </div>
 
