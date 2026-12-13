@@ -62,10 +62,7 @@
 
 <div align="center">
 
-![Followers](https://img.shields.io/github/followers/QeeoDev?style=for-the-badge&color=4D6BFE&logo=github&labelColor=1f2328&label=Followers)
-![FadeMail](https://img.shields.io/github/stars/QeeoDev/fademail?style=for-the-badge&color=4D6BFE&logo=star&labelColor=1f2328&label=FadeMail)
-![Murmur](https://img.shields.io/github/stars/QeeoDev/Murmur?style=for-the-badge&color=4D6BFE&logo=star&labelColor=1f2328&label=Murmur)
-![bilipc_dev](https://img.shields.io/github/stars/QeeoDev/bilipc_dev?style=for-the-badge&color=4D6BFE&logo=star&labelColor=1f2328&label=bilipc_dev)
+<img src="https://raw.githubusercontent.com/QeeoDev/QeeoDev/main/profile/contributions.svg" alt="Contribution Graph" width="100%" />
 
 </div>
 
@@ -81,7 +78,6 @@
 
 ## 📮 联系
 
-- GitHub：[@QeeoDev](https://github.com/QeeoDev)
 - 邮箱：[wuyyds28@qq.com](mailto:wuyyds28@qq.com)
 - 问题与想法，也欢迎直接在对应仓库提 Issue
 
