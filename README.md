@@ -8,6 +8,10 @@
 
 ![Profile Views](https://komarev.com/ghpvc/?username=QeeoDev&color=4D6BFE&style=for-the-badge&label=VIEWS)
 
+<a href="https://rice.hetose.qzz.io">
+  <img src="https://img.shields.io/badge/%E8%AF%B7%E6%88%91%E5%90%83%E4%B8%80%E7%A2%97%E9%A5%AD-%E8%B5%9E%E5%8A%A9-4D6BFE?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="Sponsor" />
+</a>
+
 </div>
 
 ## 🧭 关于我
@@ -50,6 +54,22 @@
 
 ![Followers](https://img.shields.io/github/followers/QeeoDev?style=for-the-badge&color=4D6BFE&logo=github&labelColor=1f2328&label=Followers)
 ![Stars](https://img.shields.io/github/stars/QeeoDev/fademail?style=for-the-badge&color=4D6BFE&logo=star&labelColor=1f2328&label=FadeMail%20Stars)
+
+</div>
+
+## 🍚 赞助
+
+如果这些开源项目帮到了你，可以请我吃一碗饭。赞助完全自愿，不是购买服务，也不解锁任何特权。
+
+<div align="center">
+
+<a href="https://rice.hetose.qzz.io">
+  <img src="https://img.shields.io/badge/%E8%AF%B7%E6%88%91%E5%90%83%E4%B8%80%E7%A2%97%E9%A5%AD-rice.hetose.qzz.io-4D6BFE?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="请我吃一碗饭" />
+</a>
+
+微信 / 支付宝 · 金额随意 · 是否公开由你决定
+
+**https://rice.hetose.qzz.io**
 
 </div>
 
